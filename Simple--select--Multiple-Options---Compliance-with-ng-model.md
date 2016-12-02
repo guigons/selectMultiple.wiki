@@ -10,7 +10,7 @@ Have a Lot Of Fun!!!
 
 ------------------------------------------------------------------------------------------------------
 
-Uma maneira simples de usar o componente html <select> com múltiplas opções selecionáveis e integrado com ng-model.
+Uma maneira simples de usar o componente html select com múltiplas opções selecionáveis e integrado com ng-model.
 
 * Sem dependencias de Jquery
 * 1 novo filtro
