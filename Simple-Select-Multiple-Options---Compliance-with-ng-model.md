@@ -1,5 +1,5 @@
 
-It's is a simple way to use <select> html component with multiple selectable options and integrated with ng-model.
+It's a simple way to use <select> html component with multiple selectable options and integrated with ng-model.
 
 * No dependency JQuery
 * 1 new Filter
